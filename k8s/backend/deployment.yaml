@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: ghcr.io/ahmednasser04/kubeshort-backend:79e4bf969fe2986bce5fd34cb7eae31ea8cbb994
+        image: ghcr.io/ahmednasser04/kubeshort-backend:8a6897e76cd948b58be80e1edf6d98013f511f2e
         ports:
         - containerPort: 3000
 
